@@ -1,6 +1,6 @@
 # Apache Pony Mail (Incubating)
 
-**Development on this project has shifted to [incubator-ponymail-foal](https://github.com/apache/ponymail-foal)**. This repository is now deprecated.
+**Development on this project has shifted to [ponymail-foal](https://github.com/apache/ponymail-foal)**. This repository is now deprecated.
 
 <img src="https://github.com/apache/incubator-ponymail/blob/master/site/images/logo_large.png" align="left"/><br/><br/>
 Apache Pony Mail (Incubating) is a web-based mail archive browser
